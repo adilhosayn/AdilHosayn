@@ -92,13 +92,26 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" />
-  <!-- Add more if you want (nodejs, python, etc.) -->
 </div>
 
 <br>
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/adilhosayn/adilhosayn/output/github-snake.svg" alt="Contribution snake animation" width="80%" />
+  <!-- If dark version preferred: use github-snake-dark.svg instead -->
+</div>
+
+<div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=adilhosayn.adilhosayn" alt="Visitor badge" />
+</div>
+
+<hr width="50%" align="center">
+
+<h2 align="center">Proudly working with</h2>
+
+<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 40px; margin: 20px 0;">
+  <img src="https://storage.googleapis.com/taikai-storage/images/8f230ec0-66b3-11ea-bd45-2f597b047bb8outsystems-logo.png" alt="OutSystems Logo" height="80" />
+  <img src="https://bubble.io/blog/content/images/size/w1200/2023/07/our-mission.png" alt="Bubble Logo" height="80" />
 </div>
 
 <p align="center">
