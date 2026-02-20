@@ -97,11 +97,6 @@
 <br>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adilhosayn/adilhosayn/output/github-snake.svg" alt="Contribution snake animation" width="80%" />
-  <!-- If dark version preferred: use github-snake-dark.svg instead -->
-</div>
-
-<div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=adilhosayn.adilhosayn" alt="Visitor badge" />
 </div>
 
