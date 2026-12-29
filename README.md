@@ -1,8 +1,10 @@
 <p>
-<img src="assets/hero.svg" width="100%" alt="One person. Whole product. Adil Hussain, AI products and full stack engineering.">
+<img src="assets/hero.svg" width="100%" alt="I build AI products from idea to launch. Adil Hussain, AI products and full stack engineering.">
 </p>
 
-I'm Adil. I take a product from the first idea to paying customers: design, code, AI, launch and support. I run a Fiverr Level 2 agency, I founded and coded my own online store, and I teach full stack development.
+**A live perfume store, a WhatsApp bot for phone shops, a camera that spots danger, and tools that automate office work.**
+
+I'm Adil. I built all of these. I also run a Fiverr Level 2 agency for clients and teach full stack web development.
 
 **[Email me](mailto:adilhosayn@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/adil-hosayn-44a522231)** · +92 316 3311123 · Sukkur, Pakistan, working remotely
 
@@ -13,6 +15,14 @@ I'm Adil. I take a product from the first idea to paying customers: design, code
 </p>
 
 **[llowkey.com](https://www.llowkey.com)** is mine end to end: brand, packaging, storefront, checkout, order emails, order tracking and SEO. No team. Built with Next.js, TypeScript, Supabase and Vercel.
+
+<br>
+
+<p>
+<a href="https://github.com/adilhosayn/eagle-eye-ai-surveillance"><img src="assets/work/eagle.webp" width="100%" alt="Eagle Eye AI. Eagle Eye sees danger and sounds the alarm. Pistols, knives, and people in places they should not be. The picture shows a restricted area warning on a street camera clip."></a>
+</p>
+
+**[Eagle Eye AI](https://github.com/adilhosayn/eagle-eye-ai-surveillance)** watches a live camera. If it spots a pistol or knife it checks again before it sounds a siren, then saves a snapshot and a clip as evidence. I extended the open source [sentinel vision](https://github.com/hbogdanov/sentinel-vision) project with the weapon detection, the siren and the live alert screen. YOLO11, OpenCV, FastAPI, Streamlit and SQLite.
 
 <br>
 
@@ -46,7 +56,6 @@ I'm Adil. I take a product from the first idea to paying customers: design, code
 | **[Lead research agent](https://github.com/adilhosayn/lead-research-agent)** | Outreach drafts built only from sourced facts, never sent without approval |
 | **[WhatsApp order triage](https://github.com/adilhosayn/whatsapp-order-triage)** | Sorts shop messages in English and Roman Urdu by what needs a reply first |
 | **[RAG eval lab](https://github.com/adilhosayn/rag-eval-lab)** | Compares search setups and tests when a system should refuse to answer |
-| **[Eagle Eye AI](https://github.com/adilhosayn/eagle-eye-ai-surveillance)** | Spots pistols and knives on CCTV and sounds a siren. Extends the open source [sentinel vision](https://github.com/hbogdanov/sentinel-vision) |
 
 The shop, support, sales and invoice demos all use made up data.
 
@@ -98,6 +107,6 @@ The shop, support, sales and invoice demos all use made up data.
 <img src="assets/skills/wordpress.svg" height="34" alt="WordPress">
 </p>
 
-## Need one person who can do all of it?
+## Have something to build?
 
 **[Write to me](mailto:adilhosayn@gmail.com)** with the problem. I will tell you how I would build it.
