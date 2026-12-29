@@ -6,7 +6,7 @@
 
 I'm Adil. I built all of these. I also run a Fiverr Level 2 agency for clients and teach full stack web development.
 
-**[Email me](mailto:adilhosayn@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/adil-hosayn-44a522231)** · +92 316 3311123 · Sukkur, Pakistan, working remotely
+**[Email me](mailto:adilhosayn@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/adilhosayn)** · +92 316 3311123 · Sukkur, Pakistan, working remotely
 
 <br>
 
