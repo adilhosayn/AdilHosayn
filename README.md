@@ -56,6 +56,7 @@ I'm Adil. I built all of these. I also run a Fiverr Level 2 agency for clients a
 | **[Lead research agent](https://github.com/adilhosayn/lead-research-agent)** | Outreach drafts built only from sourced facts, never sent without approval |
 | **[WhatsApp order triage](https://github.com/adilhosayn/whatsapp-order-triage)** | Sorts shop messages in English and Roman Urdu by what needs a reply first |
 | **[AgentOps Platform](https://github.com/adilhosayn/agentops-platform)** | A control room for a support agent. Refunds wait for a person to approve them |
+| **[PacketCheck](https://github.com/adilhosayn/packetcheck)** | Compares order, delivery note and invoice, then suggests pay or hold with the reason |
 | **[RAG eval lab](https://github.com/adilhosayn/rag-eval-lab)** | Compares search setups and tests when a system should refuse to answer |
 | **[ragbench](https://github.com/adilhosayn/ragbench)** | Tests search setups on 60 labelled questions and flags a change that made things worse |
 
