@@ -27,16 +27,18 @@ Live CCTV monitoring that looks for pistols and knives, confirms across several 
 
 ## AI lab
 
-Smaller builds, each about one hard part of putting AI in front of real people. They use made up data, and the code is available on request.
+Smaller builds, each about one hard part of automating work that people need to trust. Most run on rules you can read, some can plug in an AI model, and all of them use made up data. Code for the two without a link is available on request.
 
 | Build | The question it answers |
 |:--|:--|
+| **[Support handoff agent](https://github.com/adilhosayn/support-handoff-agent)** | When should a WhatsApp bot stop talking and call a person? |
+| **[Receipt extraction eval](https://github.com/adilhosayn/receipt-extraction-eval)** | How often is invoice reading wrong on layouts it has never seen, and does it flag its own mistakes? |
+| **[Lead research agent](https://github.com/adilhosayn/lead-research-agent)** | Can outreach drafts use only facts with a source, and never send without approval? |
+| **[WhatsApp order triage](https://github.com/adilhosayn/whatsapp-order-triage)** | Which customer message, in English or Roman Urdu, needs a reply first? |
+| **[Phone shop WhatsApp bot](https://github.com/adilhosayn/phone-shop-whatsapp-bot)** | Can a bot answer stock and price questions without ever making up a price? |
+| **[RAG eval lab](https://github.com/adilhosayn/rag-eval-lab)** | Which search setup fits these documents, and when should the system refuse to answer? |
 | **AgentOps Platform** | How do you let a support agent act without letting it approve its own refunds? |
-| **Support handoff agent** | When should a WhatsApp bot stop talking and call a person? |
 | **ragbench** | Did that change make retrieval better or worse, and should the build fail? |
-| **Receipt extraction eval** | How often is invoice reading wrong on layouts it has never seen, and does it flag its own mistakes? |
-| **Lead research agent** | Can outreach drafts use only facts with a source, and never send without approval? |
-| **WhatsApp order triage** | Which customer message, in English or Roman Urdu, needs a reply first? |
 
 ## What I work with
 
