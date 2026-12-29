@@ -1,48 +1,68 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adilhosayn/AdilHosayn/main/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/adilhosayn/AdilHosayn/main/assets/hero-light.svg" width="100%" alt="Adil Hussain, AI product builder and full stack engineer. I take products from idea to launch, and I test the AI parts before I trust them.">
-</picture>
+<img src="assets/hero.svg" width="100%" alt="One person. Whole product. Adil Hussain, AI products and full stack engineering.">
 </p>
 
-I build web products, AI agents and automation for clients, and I run my own online store on code I wrote. I also teach full stack web development. Based in Sukkur, Pakistan, and working remotely.
+I'm Adil. I take a product from the first idea to paying customers: design, code, AI, launch and support. I run a Fiverr Level 2 agency, I founded and coded my own online store, and I teach full stack development.
 
-**[Email](mailto:adilhosayn@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/adil-hosayn-44a522231)** · **[llowkey.com](https://www.llowkey.com)** · +92 316 3311123
+**[Email me](mailto:adilhosayn@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/adil-hosayn-44a522231)** · +92 316 3311123 · Sukkur, Pakistan, working remotely
 
-## Work you can open
+<br>
 
-### [llowkey.com](https://www.llowkey.com)
-My own fragrance brand, live and taking orders. I built the whole store alone: catalogue, checkout with cash on delivery, order emails, order tracking and SEO.
-`Next.js` `TypeScript` `Supabase` `Vercel` `Resend`
+<p>
+<a href="https://www.llowkey.com"><img src="assets/work/llowkey.webp" width="100%" alt="I started a perfume brand, then coded its store. Live at llowkey.com, taking orders."></a>
+</p>
 
-### [Sensitive area intrusion detection](https://github.com/adilhosayn/sensitive-area-intrusion-detection-system)
-Upload a clip or go live from a webcam. It tracks people, vehicles, drones and weapons, then raises an alert when one of them breaks a rule you can read.
-`YOLOv8` `DeepSORT` `FastAPI` `React` `TypeScript`
+**[llowkey.com](https://www.llowkey.com)** is mine end to end: brand, packaging, storefront, checkout, order emails, order tracking and SEO. No team. Built with Next.js, TypeScript, Supabase and Vercel.
 
-<a href="https://github.com/adilhosayn/sensitive-area-intrusion-detection-system"><img src="https://raw.githubusercontent.com/adilhosayn/sensitive-area-intrusion-detection-system/main/docs/assets/demo.gif" width="100%" alt="Screen recording: a clip is uploaded, then an annotated video and a list of alerts appear"></a>
+<br>
 
-### [Eagle Eye AI](https://github.com/adilhosayn/eagle-eye-ai-surveillance)
-Live CCTV monitoring that looks for pistols and knives, confirms across several frames to cut false alarms, sounds a siren and saves the evidence. Extends the open source [sentinel vision](https://github.com/hbogdanov/sentinel-vision) project.
-`YOLO11` `OpenCV` `FastAPI` `Streamlit` `SQLite`
+<p>
+<a href="https://github.com/adilhosayn/phone-shop-whatsapp-bot"><img src="assets/work/phonebot.webp" width="100%" alt="It answers the customer. It never makes up a price. Speaks English and Roman Urdu. Bargaining goes straight to the owner."></a>
+</p>
 
-## AI lab
+**[Phone shop WhatsApp bot](https://github.com/adilhosayn/phone-shop-whatsapp-bot)** copies every price and battery figure from the shop's own stock list. 29 automated tests pass. It runs in a test chat today and is not on a live shop number yet. Node.js, no dependencies.
 
-Smaller builds, each about one hard part of automating work that people need to trust. Most run on rules you can read, some can plug in an AI model, and all of them use made up data. Code for the two without a link is available on request.
+<br>
 
-| Build | The question it answers |
+<p>
+<a href="https://github.com/adilhosayn/sensitive-area-intrusion-detection-system"><img src="assets/work/intrusion.webp" width="100%" alt="Cameras record. This one notices. People, vehicles, drones and weapons, tracked live and checked against rules."></a>
+</p>
+
+**[Intrusion detection](https://github.com/adilhosayn/sensitive-area-intrusion-detection-system)** takes an uploaded clip or a live webcam and gives back marked video and a timeline of alerts. [Watch the recording](https://github.com/adilhosayn/sensitive-area-intrusion-detection-system/blob/main/docs/assets/demo.gif). YOLOv8, DeepSORT, FastAPI and React.
+
+<br>
+
+<p>
+<a href="https://github.com/adilhosayn/receipt-extraction-eval"><img src="assets/work/receipts.webp" width="100%" alt="7 out of 8. When it reads an invoice wrong, it says so. On 8 awkward layouts it had never seen, all 8 had a mistake. It flagged 7 for a person to check."></a>
+</p>
+
+**[Receipt extraction eval](https://github.com/adilhosayn/receipt-extraction-eval)** publishes its bad numbers too: 64% of fields right on layouts it had never seen. I would rather know that before a customer does. Python, 20 automated tests.
+
+## More to open
+
+| Build | What it shows |
 |:--|:--|
-| **[Support handoff agent](https://github.com/adilhosayn/support-handoff-agent)** | When should a WhatsApp bot stop talking and call a person? |
-| **[Receipt extraction eval](https://github.com/adilhosayn/receipt-extraction-eval)** | How often is invoice reading wrong on layouts it has never seen, and does it flag its own mistakes? |
-| **[Lead research agent](https://github.com/adilhosayn/lead-research-agent)** | Can outreach drafts use only facts with a source, and never send without approval? |
-| **[WhatsApp order triage](https://github.com/adilhosayn/whatsapp-order-triage)** | Which customer message, in English or Roman Urdu, needs a reply first? |
-| **[Phone shop WhatsApp bot](https://github.com/adilhosayn/phone-shop-whatsapp-bot)** | Can a bot answer stock and price questions without ever making up a price? |
-| **[RAG eval lab](https://github.com/adilhosayn/rag-eval-lab)** | Which search setup fits these documents, and when should the system refuse to answer? |
-| **AgentOps Platform** | How do you let a support agent act without letting it approve its own refunds? |
-| **ragbench** | Did that change make retrieval better or worse, and should the build fail? |
+| **[Support handoff agent](https://github.com/adilhosayn/support-handoff-agent)** | A WhatsApp support bot that knows when to stop and call a person |
+| **[Lead research agent](https://github.com/adilhosayn/lead-research-agent)** | Outreach drafts built only from sourced facts, never sent without approval |
+| **[WhatsApp order triage](https://github.com/adilhosayn/whatsapp-order-triage)** | Sorts shop messages in English and Roman Urdu by what needs a reply first |
+| **[RAG eval lab](https://github.com/adilhosayn/rag-eval-lab)** | Compares search setups and tests when a system should refuse to answer |
+| **[Eagle Eye AI](https://github.com/adilhosayn/eagle-eye-ai-surveillance)** | Spots pistols and knives on CCTV and sounds a siren. Extends the open source [sentinel vision](https://github.com/hbogdanov/sentinel-vision) |
 
-## What I work with
+The shop, support, sales and invoice demos all use made up data.
 
-**AI and automation**
+## Where I have done it
+
+**Now:** Founder of Dysconect, my Fiverr Level 2 agency. Founder of llowkey fragrances. Full Stack Web Development Instructor at Saylani Mass IT Training.
+
+**2026:** Full Stack Engineer and AI Automation Specialist at Ironbridge Global. Digital Marketing Instructor at Sukkur IBA University (PITP).
+
+**2025 to 2026:** Junior Full Stack, OutSystems and Agentic AI Developer at Lighthouse.
+
+**2023 to 2025:** AI annotation at SuperAnnotate, data labeling at Outlier, frontend at Novasync.
+
+**Education:** BS Computer Science, Sukkur IBA University, on a fully funded scholarship given to the top 100 of 5,000 applicants. OutSystems Associate Developer, certified in O11 and ODC. I speak English, Urdu, Sindhi and Balochi.
+
+## What I build with
 
 <p>
 <img src="assets/skills/python.svg" height="34" alt="Python">
@@ -52,20 +72,10 @@ Smaller builds, each about one hard part of automating work that people need to 
 <img src="assets/skills/human_approval_flows.svg" height="34" alt="Human approval flows">
 <img src="assets/skills/whatsapp_cloud_api.svg" height="34" alt="WhatsApp Cloud API">
 <img src="assets/skills/cursor.svg" height="34" alt="Cursor">
-</p>
-
-**Computer vision**
-
-<p>
 <img src="assets/skills/yolo.svg" height="34" alt="YOLO">
 <img src="assets/skills/opencv.svg" height="34" alt="OpenCV">
 <img src="assets/skills/fastapi.svg" height="34" alt="FastAPI">
 <img src="assets/skills/streamlit.svg" height="34" alt="Streamlit">
-</p>
-
-**Full stack**
-
-<p>
 <img src="assets/skills/typescript.svg" height="34" alt="TypeScript">
 <img src="assets/skills/react.svg" height="34" alt="React">
 <img src="assets/skills/next_js.svg" height="34" alt="Next.js">
@@ -74,11 +84,6 @@ Smaller builds, each about one hard part of automating work that people need to 
 <img src="assets/skills/node_js.svg" height="34" alt="Node.js">
 <img src="assets/skills/express.svg" height="34" alt="Express">
 <img src="assets/skills/rest_apis.svg" height="34" alt="REST APIs">
-</p>
-
-**Data, hosting and delivery**
-
-<p>
 <img src="assets/skills/supabase.svg" height="34" alt="Supabase">
 <img src="assets/skills/postgresql.svg" height="34" alt="PostgreSQL">
 <img src="assets/skills/mongodb.svg" height="34" alt="MongoDB">
@@ -86,11 +91,6 @@ Smaller builds, each about one hard part of automating work that people need to 
 <img src="assets/skills/vercel.svg" height="34" alt="Vercel">
 <img src="assets/skills/github_actions.svg" height="34" alt="GitHub Actions">
 <img src="assets/skills/git.svg" height="34" alt="Git">
-</p>
-
-**Low code and scripting**
-
-<p>
 <img src="assets/skills/outsystems.svg" height="34" alt="OutSystems">
 <img src="assets/skills/bubble_io.svg" height="34" alt="Bubble.io">
 <img src="assets/skills/selenium.svg" height="34" alt="Selenium">
@@ -98,26 +98,6 @@ Smaller builds, each about one hard part of automating work that people need to 
 <img src="assets/skills/wordpress.svg" height="34" alt="WordPress">
 </p>
 
-## Experience
+## Need one person who can do all of it?
 
-| When | Role |
-|:--|:--|
-| Now | **Founder, Dysconect.** Fiverr Level 2 agency for AI chatbots, automation and web apps |
-| Now | **Founder, llowkey fragrances** |
-| Oct 2026 to now | **Full Stack Web Development Instructor,** Saylani Mass IT Training |
-| 2026 | **Digital Marketing Instructor,** Sukkur IBA University (PITP) |
-| Apr to Sep 2026 | **Full Stack Engineer and AI Automation Specialist,** Ironbridge Global |
-| Jun 2025 to Mar 2026 | **Junior Full Stack, OutSystems and Agentic AI Developer,** Lighthouse |
-| Feb to Jun 2025 | **Software Engineer, AI Annotation,** SuperAnnotate |
-| Jun to Dec 2024 | **Software Engineer, Data Labeling,** Outlier |
-| Jun to Dec 2023 | **Frontend Developer,** Novasync |
-
-**Education:** BS Computer Science, Sukkur IBA University, 2021 to 2025, on a fully funded Sindh Talent Hunt scholarship (top 100 of 5,000 applicants).
-
-**Certified:** OutSystems Associate Developer, O11 and ODC.
-
-**Languages:** English, Urdu, Sindhi, Balochi.
-
-## Hiring, or have something to build?
-
-Write to **[adilhosayn@gmail.com](mailto:adilhosayn@gmail.com)**. Tell me the problem and I will tell you how I would approach it.
+**[Write to me](mailto:adilhosayn@gmail.com)** with the problem. I will tell you how I would build it.
