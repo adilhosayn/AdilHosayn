@@ -1,8 +1,8 @@
 <p>
-<img src="assets/hero.svg" width="100%" alt="I build AI products from idea to launch. Adil Hussain, AI products and full stack engineering.">
+<img src="assets/banner.svg" width="100%" alt="I build AI products from idea to launch. Adil Hussain, AI products and full stack engineering.">
 </p>
 
-**A live perfume store, a WhatsApp bot for phone shops, a camera that spots danger, and tools that automate office work.**
+**A live ecommerce store, a WhatsApp bot for phone shops, a camera that spots danger, and tools that automate office work.**
 
 I'm Adil. I built all of these. I also run a Fiverr Level 2 agency for clients and teach full stack web development.
 
